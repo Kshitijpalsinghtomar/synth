@@ -13,7 +13,7 @@
 </p>
 
 <p align="center">
-  <a href="https://doi.org/10.5281/zenodo.24373016"><img src="https://zenodo.org/badge/DOI/10.5281/zenodo.24373016.svg" alt="Concept DOI" /></a>
+  <a href="https://doi.org/10.5281/zenodo.24373017"><img src="https://zenodo.org/badge/DOI/10.5281/zenodo.24373017.svg" alt="Concept DOI" /></a>
   <a href="https://github.com/Kshitijpalsinghtomar/synth/releases/tag/v1.0.0">Release 1.0.0</a>
   ·
   <a href="https://doi.org/10.5281/zenodo.24373017">Versioned Zenodo record</a>
